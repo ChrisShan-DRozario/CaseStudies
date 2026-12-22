@@ -20,3 +20,20 @@
 .art.evidence{aspect-ratio:auto;height:auto;overflow:visible;background:transparent}
 .art.evidence img{display:block;width:100%;max-width:100%;height:auto;object-fit:initial;object-position:center;margin:0}
 .card:hover .art.evidence img{transform:none}
+/* Small ambient activity in the three hero illustration layers. */
+.hero .graph-bars{transform-box:fill-box;transform-origin:50% 100%;animation:graph-rise 2.8s ease-in-out infinite alternate}
+.hero .graph-line{stroke-dasharray:110;stroke-dashoffset:110;animation:graph-draw 3.8s ease-in-out infinite alternate}
+.hero .graph-orbit{animation:graph-pulse 3s ease-in-out infinite}
+.hero .code-lines path{stroke-dasharray:220;stroke-dashoffset:0;animation:code-type 3s steps(24,end) infinite}
+.hero .code-lines path:nth-child(2){animation-delay:.45s}
+.hero .typed-code{stroke-dasharray:150;stroke-dashoffset:150;animation:code-type 2.2s steps(18,end) infinite}
+.hero .check{opacity:.12;animation:check-toggle 3.2s steps(1,end) infinite}
+.hero .check-two{animation-delay:1.05s}.hero .check-three{animation-delay:2.1s}
+.hero .workflow-pulse{animation:workflow-pulse 3.2s ease-in-out infinite}
+@keyframes graph-rise{from{transform:scaleY(.68)}to{transform:scaleY(1)}}
+@keyframes graph-draw{from{stroke-dashoffset:110}to{stroke-dashoffset:0}}
+@keyframes graph-pulse{0%,100%{opacity:.9}50%{opacity:.68}}
+@keyframes code-type{0%{stroke-dashoffset:220;opacity:.5}68%,100%{stroke-dashoffset:0;opacity:1}}
+@keyframes check-toggle{0%,48%{opacity:.12}49%,100%{opacity:1}}
+@keyframes workflow-pulse{0%,48%,100%{opacity:.55}49%,72%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.hero animateTransform{display:none}.hero .graph-bars,.hero .graph-line,.hero .graph-orbit,.hero .code-lines path,.hero .check,.hero .workflow-pulse{animation:none}.hero .graph-line{stroke-dashoffset:0}.hero .code-lines path{stroke-dashoffset:0}.hero .check{opacity:1}}
