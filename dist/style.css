@@ -16,3 +16,7 @@
 @media(max-width:950px){.proof{grid-template-columns:1fr 1fr}.lab,.services{grid-template-columns:1fr}.services{gap:30px}nav{gap:12px}}
 @media(max-width:760px){.portrait{width:34%;margin-bottom:12px}.study-grid{grid-template-columns:1fr}.chapter p,.original{font-size:16px}.hero figcaption a{padding:10px 12px}nav{flex-wrap:wrap;font-size:13px}.chapter{padding:24px 0}.proof{gap:20px}.lab .primary{padding:14px 17px}.study h1{overflow-wrap:anywhere}}
 @media(prefers-reduced-motion:reduce){.hero svg,.hero [data-layer]{transition:none;translate:none!important}}
+/* Fit supplied Featured project screenshots to card width without cropping or hover zoom. */
+.art.evidence{aspect-ratio:auto;height:auto;overflow:visible;background:transparent}
+.art.evidence img{display:block;width:100%;max-width:100%;height:auto;object-fit:initial;object-position:center;margin:0}
+.card:hover .art.evidence img{transform:none}
