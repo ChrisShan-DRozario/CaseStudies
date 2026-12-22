@@ -1,0 +1,50 @@
+CHRIS SHAN D'ROZARIO
+Business Systems & Automation | Full-Stack Developer 
+Melbourne,  VIC 3000
++61-451613381  chrisshand27@gmail.com     
+  Portfolio   Blogs on Medium 
+EXECUTIVE SUMMARY
+Results-driven technology professional with a Bachelor of Computer Science & Engineering, a Master of Business Analytics (AI Specialization), and over 10 years of experience across full-stack web development, workflow automation, API/MCP integrations, and enterprise digital systems. Skilled in designing, building, and deploying end-to-end applications, configuring automated email server pipelines, and translating complex operational requirements into reliable, scalable business solutions. Experienced collaborating across Technology, Operations, Product, and regulated enterprise environments within Agile workflows, with strong commitment to version control, thorough system documentation, and quality/compliance standards.
+CORE SKILLS & TECHNICAL STACK
+Full-Stack Development & Deployment: JavaScript, React.js, Next.js, Angular, TailwindCSS, HTML5/CSS3, Headless CMS (Sanity), end-to-end application design, build, and cloud deployment (Vercel).
+Automation, APIs & Integrations: API integrations, Model Context Protocol (MCP) pipelines, automated email workflows and email server integration, automated linting/QA pipelines, AI & autonomous agent workflows (Cursor, Claude Code, Codex, v0).
+Data, Analytics & Version Control: SQL (Supabase / Data Analysis), Git & GitHub version control, Google Analytics, Microsoft Clarity, Mouseflow, process & operational friction analysis.
+Systems, Agile & Documentation: Agile/Scrum delivery, user stories, acceptance criteria, test cases, UX/system audits, service blueprinting, change-control & technical documentation, stakeholder collaboration.
+Compliance, Accessibility & Standards: WCAG 2.1 Level AA technical remediation and automated validation, regulated B2B/enterprise environments, data privacy and structured governance.
+PROFESSIONAL EXPERIENCE
+PopCandi – Web Digital Design & Development Agency | Melbourne, Australia
+Senior Service Designer & Full-Stack Developer | Oct 2025 – Present
+
+Design, build, and deploy full-stack web applications and digital workflows end-to-end, bridging front-end interfaces (Next.js/React, TailwindCSS, HTML/CSS) with back-end services and deployment pipelines.
+Implement and maintain automated email workflows through email servers to streamline client communications and operational notifications.
+Build and maintain technical integrations using Model Context Protocol (MCP) and code-to-design/design-to-code pipelines (Figma MCP, Claude Code, Codex) to ensure 100% technical feasibility and system consistency.
+Integrate automated accessibility linting and validation into the deployment pipeline, ensuring 100% of production handoffs meet WCAG 2.1 Level AA standards prior to release.
+Conduct comprehensive system and UX audits, identifying and resolving 40+ WCAG 2.1 AA compliance issues across SaaS workflows through manual, screen-reader, and automated testing.
+Partner with senior stakeholders across Technology, Product, and Operations to translate business requirements into practical service blueprints, user flows, and technical solutions.
+Analyse operational and customer friction points using Google Analytics, Microsoft Clarity, and Mouseflow to drive continuous system and process improvements.
+
+QBurst Technologies | Melbourne / Remote
+Lead UI/UX Designer & Systems Strategist | Jan 2022 – Oct 2025
+
+Collaborated within cross-functional Agile teams alongside developers, product managers, and business stakeholders to translate complex requirements into user stories, acceptance criteria, and scalable digital solutions.
+Mapped and optimised end-to-end service journeys to reduce operational friction across customer care and internal workflows.
+Strategised and executed an accessibility and quality roadmap for the education sector, achieving WCAG 2.1 Level AA certification through rigorous testing and semantic restructuring of interactive modules.
+Built and maintained modular, component-based design systems and technical documentation to ensure consistency across multi-product ecosystems.
+Conducted analytics reviews, usability testing, and iterative validation loops to optimise information architecture and system performance.
+
+RapidValue (Aspire Systems) | India
+Senior UI/UX Engineer | Jan 2016 – Jan 2022
+
+Partnered with business analysts, software developers, and solution architects in Agile/Scrum teams to deliver enterprise SaaS platforms and mobile applications for B2B clients in financial services and other regulated industries.
+Architected a WCAG 2.1 compliant, component-based pattern library that reduced front-end remediation and development rework by 30%.
+Created interactive prototypes, system flows, and technical specifications to align business requirements with engineering implementation.
+Analysed user workflows and system analytics across responsive platforms to identify bottlenecks and improve operational efficiency.
+EDUCATION
+Master of Business Analytics (AI Specialization) — Deakin University, Burwood, Melbourne
+Bachelor of Computer Science & Engineering — MG University, Kerala, India
+CERTIFICATIONS
+Certified User Experience Analyst (CXA) — Human Factors International (2025)
+Certified Usability Analyst (CUA) — Human Factors International (2021)
+Enterprise Design Practitioner — IBM (2021)
+
+
