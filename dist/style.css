@@ -37,3 +37,9 @@
 @keyframes check-toggle{0%,48%{opacity:.12}49%,100%{opacity:1}}
 @keyframes workflow-pulse{0%,48%,100%{opacity:.55}49%,72%{opacity:1}}
 @media(prefers-reduced-motion:reduce){.hero animateTransform{display:none}.hero .graph-bars,.hero .graph-line,.hero .graph-orbit,.hero .code-lines path,.hero .check,.hero .workflow-pulse{animation:none}.hero .graph-line{stroke-dashoffset:0}.hero .code-lines path{stroke-dashoffset:0}.hero .check{opacity:1}}
+/* Reveal the three service words in a short left-to-right sequence on page load. */
+.services h3{clip-path:inset(0 100% 0 0);animation:service-word-reveal .95s cubic-bezier(.22,.7,.22,1) forwards}
+.services>div:nth-child(2) h3{animation-delay:.22s}
+.services>div:nth-child(3) h3{animation-delay:.44s}
+@keyframes service-word-reveal{0%{clip-path:inset(0 100% 0 0);transform:translateX(-12px);opacity:.45}100%{clip-path:inset(0 0 0 0);transform:translateX(0);opacity:1}}
+@media(prefers-reduced-motion:reduce){.services h3{clip-path:none;animation:none;transform:none;opacity:1}}
