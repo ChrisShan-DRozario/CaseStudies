@@ -15,14 +15,10 @@ const flows=[
  [],[],['Observe','Journey','Map','Handoffs','Specify','User stories','Verify','Acceptance']
 ]
 function artwork(i){
- const shots=[
-  ['image(1).webp','Firefly Express redesigned homepage'],
-  ['image.webp','Electric vehicle insights dashboard'],
-  ['ux-research0.png','Claude-assisted UX research workspace'],
-  ['image(2).webp','Redesigned redBus landing page']
- ]
- const shot=shots[i]
- return shot?`<div class="art evidence"><img alt="${shot[1]}" src="images/${shot[0]}"></div>`:''
+ if(i===3)return '<div class="art fire"><img alt="Redesigned Firefly Express booking homepage" src="images/travel12.png"></div>'
+ if(i===1)return `<div class="art web"><div class="browser"><div class="bar">● ● ●</div><div class="mock"><b>Interface</b><span>01</span></div><div class="mock"><b>Services</b><span>02</span></div><div class="mock"><b>Deployment</b><span>03</span></div></div><div class="code">&lt;/&gt;</div></div>`
+ if(i===2)return `<div class="art mail"><div class="letter">✉</div><div class="branch"></div><div class="ends"><span>Customer</span><span>Operations</span></div></div>`
+ return `<div class="art engine"><div class="orbit"></div><b>✳</b><span>01 &nbsp; Audit</span><span>02 &nbsp; Build</span><span>03 &nbsp; Review</span><span>04 &nbsp; Deploy</span></div>`
 }
 const entries=projects.map(([slug,title,tags,context,summary,tools,problem,approach,outcome,images=[],links=[]],i)=>{
  const next=projects[(i+1)%projects.length]
@@ -32,7 +28,7 @@ const entries=projects.map(([slug,title,tags,context,summary,tools,problem,appro
  const flow=flows[i]?.length?`<ol class="flow">${flows[i].map((v,j)=>j%2?'':`<li><small>${num(j/2)}</small><b>${v}</b>${flows[i][j+1]}</li>`).join('')}</ol>`:''
  const file='studies/'+slug+'.html'
  const original=existsSync(file)?readFileSync(file,'utf8'):''
- const header=home.split('<main>')[0].replace(/<title>.*?<\/title>/,'<title>'+escape(title)+' | Chris Shan D’Rozario</title>').replace(/name="description" content="[^"]+"/,'name="description" content="'+escape(summary)+'"').replaceAll('href="#','href="../../#').replace(/href="style.css(?:\?[^\"]*)?"/,'href="../../style.css?v=cards-fit"')
+ const header=home.split('<main>')[0].replace(/<title>.*?<\/title>/,'<title>'+escape(title)+' | Chris Shan D’Rozario</title>').replace(/name="description" content="[^"]+"/,'name="description" content="'+escape(summary)+'"').replaceAll('href="#','href="../../#').replace('href="style.css"','href="../../style.css"')
  writeFileSync(dir+'/index.html',header+`<main class="study"><a class="back" href="../../#project-${num(i)}">← Selected work</a>
  <small>${num(i)} / ${context}</small><h1>${original?original.match(/<h2>(.*?)<\/h2>/)?.[1]||escape(title):escape(title)}</h1><p class="lead">${summary}</p><p class="stack">${tools}</p>
  ${flow}
@@ -47,7 +43,5 @@ const entries=projects.map(([slug,title,tags,context,summary,tools,problem,appro
  const attrs=`id="project-${num(i)}" data-tags="${escape(tags)}" href="work/${slug}/"`
  return i<4?`<a class="card" ${attrs}>${artwork(i)}<small>${num(i)} / ${escape(context)}</small><h3>${escape(title)}</h3><p>${summary}</p><strong>View case study →</strong></a>`:`<a class="row" ${attrs}><small>${num(i)}</small><strong>${escape(title)}</strong><span>${escape(tags.split('|')[0])}</span><b>↗</b></a>`
 })
-for (const slug of ['agentic-design-engine','full-stack-development','communication-automation','accessibility-qa','component-system','service-journeys','figma-mcp']) {
- rmSync('dist/work/'+slug,{recursive:true,force:true})
-}
+rmSync('dist/work/figma-mcp',{recursive:true,force:true})
 writeFileSync('dist/index.html',home.replace('<!--projects-->',`<div class="collection"><h3>Featured projects</h3><div class="cards">${entries.slice(0,4).join('')}</div></div><div class="collection"><h3>More projects</h3>${entries.slice(4).join('')}</div>`))
